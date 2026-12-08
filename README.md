@@ -1,4 +1,8 @@
 # macos_install
+<!-- ressl-badges -->
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
+![Ruby](https://img.shields.io/badge/Ruby-CC342D)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
 
 [![Codacy Badge](https://api.codacy.com/project/badge/Grade/ea0525f63d0b4421b8f96d79cb018fbf)](https://app.codacy.com/app/r.ressl/macos_install?utm_source=github.com&utm_medium=referral&utm_content=safematix/macos_install&utm_campaign=badger)
 [![Codacy Badge](https://api.codacy.com/project/badge/Grade/ea0525f63d0b4421b8f96d79cb018fbf)](https://app.codacy.com/app/r.ressl/macos_install?utm_source=github.com&utm_medium=referral&utm_content=safematix/macos_install&utm_campaign=badger)
