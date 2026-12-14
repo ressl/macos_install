@@ -572,7 +572,7 @@
             "Vertical Spacing" = 1;
             "Visual Bell" = 1;
             "Window Type" = 0;
-            "Working Directory" = "/Users/rressl";
+            "Working Directory" = "~";
         },
                 {
             "ASCII Anti Aliased" = 1;
@@ -929,7 +929,7 @@
             "Vertical Spacing" = 1;
             "Visual Bell" = 1;
             "Window Type" = 0;
-            "Working Directory" = "/Users/rressl";
+            "Working Directory" = "~";
         }
     );
     NoSyncCommandHistoryHasEverBeenUsed = 1;
